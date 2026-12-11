@@ -1,0 +1,29 @@
+{
+  "name": "intelliex-jewellery-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IntellieX Jewellery CRM - Complete Full-Stack Multi-Tenant SaaS Application",
+  "scripts": {
+    "dev": "pnpm --parallel run dev",
+    "build": "pnpm --recursive run build",
+    "test": "pnpm --recursive run test",
+    "lint": "pnpm --recursive run lint",
+    "db:generate": "pnpm --filter @intelliex/database db:generate",
+    "db:migrate": "pnpm --filter @intelliex/database db:migrate",
+    "db:seed": "pnpm --filter @intelliex/database db:seed"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma",
+      "esbuild",
+      "bcrypt"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 980
+  },
+  "dpr": 3,
+  "mainGrid": {
+    "x": 280,
+    "y": 80,
+    "width": 1136,
+    "height": 876
+  },
+  "leftCol": {
+    "x": 280,
+    "y": 80,
+    "width": 652.65625,
+    "height": 876
+  },
+  "rightCol": {
+    "x": 956.65625,
+    "y": 80,
+    "width": 459.328125,
+    "height": 876
+  },
+  "searchBar": {
+    "x": 281,
+    "y": 81,
+    "width": 650.65625,
+    "height": 67
+  },
+  "prodGrid": {
+    "x": 281,
+    "y": 148,
+    "width": 650.65625,
+    "height": 807
+  },
+  "firstProdCard": {
+    "x": 297,
+    "y": 164,
+    "width": 303.328125,
+    "height": 250.328125
+  },
+  "customerBox": {
+    "x": 957.65625,
+    "y": 81,
+    "width": 457.328125,
+    "height": 96.5
+  },
+  "cartBox": {
+    "x": 957.65625,
+    "y": 177.5,
+    "width": 457.328125,
+    "height": 509.5
+  },
+  "firstCartCard": {
+    "x": 969.65625,
+    "y": 189.5,
+    "width": 433.328125,
+    "height": 145
+  },
+  "summaryBox": {
+    "x": 957.65625,
+    "y": 687,
+    "width": 457.328125,
+    "height": 268
+  },
+  "visibleText": "Scanner Ready\nGOLD_22K\nSKU-GLD-NK-001\n22K Royal Kundan Bridal Haar Set\nGross: 68.45g \u2022 Net: 60.25g\nEst. Price\n\u20b95,12,000\nGOLD_18K\nSKU-DIA-RG-002\n18K Eternia Solitaire Diamond Ring (1.02 ct)\nGross: 4.85g \u2022 Net: 4.646g\nEst. Price\n\u20b93,65,000\nGOLD_22K\nSKU-GLD-BN-003\n22K Antique Temple Lakshmi Kada Pair\nGross: 44.3g \u2022 Net: 42.8g\nEst. Price\n\u20b93,68,000\nGOLD_24K\nSKU-COI-GLD-004\n24K 999 Fine Gold Minted Coin (10 Grams)\nGross: 10g \u2022 Net: 10g\nEst. Price\n\u20b978,500\nSILVER\nSKU-SLV-THL-005\n925 Pure Silver Maha Laxmi Aarti Thali (350g)\nGross: 350g \u2022 Net: 350g\nEst. Price\n\u20b942,500\nPLATINUM\nSKU-PLT-BND-006\nPt950 His & Hers Platinum Diamond Love Bands\nGross: 12.5g \u2022 Net: 12.44g\nEst. Price\n\u20b974,000\nCustomer Information\nRegistered CRM Client\n-- Choose Registered Customer --\nRajesh Sharma (+91 98210 55443) \u2022 Points: 1250\nPriya Kapoor (+91 98330 66778) \u2022 Points: 3400\nAmit Patel (+91 98790 11223) \u2022 Points: 400\n22K Royal Kundan Bridal Haar Set\nSKU-GLD-NK-001 \u2022 HUID: H916A8201\nGross Wt\n68.45g\nNet Wt\n60.250g\nRate/g\n\u20b97015\nMaking/g\n\u20b9550\nItem Total (incl. 3% GST):\n\u20b94,93,700\n18K Eternia Solitaire Diamond Ring (1.02 ct)\nSKU-DIA-RG-002 \u2022 HUID: H750D9931\nGross Wt\n4.85g\nNet Wt\n4.646g\nRate/g\n\u20b95740\nMaking/g\n\u20b912000\nItem Total (incl. 3% GST):\n\u20b939,828\n22K Antique Temple Lakshmi Kada Pair\nSKU-GLD-BN-003 \u2022 HUID: H916B1123\nGross Wt\n44.3g\nNet Wt\n42.800g\nRate/g\n\u20b97015\nMaking/g\n\u20b9480\nItem Total (incl. 3% GST):\n\u20b93,41,975\nTaxable Amount\n\u20b98,50,003\nJewellery GST (3% CGST 1.5% + SGST 1.5%)\n+\u20b925,500\nOld Gold Exchange Value\nNet Payable\nGross: 117.600 g \u2022 Net: 107.696 g\n\u20b98,30,503\nUPI / QR\nCard POS\nCash\nNEFT/RTGS\nBill & Issue Invoice (\u20b98,30,503)"
+}

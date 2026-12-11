@@ -1,0 +1,88 @@
+{
+  "scrollWidth": 1440,
+  "scrollHeight": 1030,
+  "viewport": {
+    "width": 1440,
+    "height": 1030
+  },
+  "dpr": 3,
+  "sidebar": {
+    "x": 0,
+    "y": 0,
+    "width": 256,
+    "height": 1030
+  },
+  "topHeader": {
+    "x": 256,
+    "y": 0,
+    "width": 1184,
+    "height": 56
+  },
+  "main": {
+    "x": 256,
+    "y": 56,
+    "width": 1184,
+    "height": 974
+  },
+  "execHeader": {
+    "x": 280,
+    "y": 80,
+    "width": 1136,
+    "height": 66.5
+  },
+  "todayCard": {
+    "x": 280,
+    "y": 162.5,
+    "width": 275,
+    "height": 106.5
+  },
+  "monthCard": {
+    "x": 567,
+    "y": 162.5,
+    "width": 275,
+    "height": 106.5
+  },
+  "dueCard": {
+    "x": 854,
+    "y": 162.5,
+    "width": 275,
+    "height": 106.5
+  },
+  "vaultCard": {
+    "x": 1141,
+    "y": 162.5,
+    "width": 275,
+    "height": 106.5
+  },
+  "metalStrip": {
+    "x": 280,
+    "y": 285,
+    "width": 1136,
+    "height": 76
+  },
+  "dailyChart": {
+    "x": 280,
+    "y": 377,
+    "width": 752,
+    "height": 301
+  },
+  "pieChart": {
+    "x": 1048,
+    "y": 377,
+    "width": 368,
+    "height": 301
+  },
+  "fastMoving": {
+    "x": 280,
+    "y": 694,
+    "width": 560,
+    "height": 304
+  },
+  "salesLeaders": {
+    "x": 856,
+    "y": 694,
+    "width": 560,
+    "height": 304
+  },
+  "visibleText": "Executive Overview\nBandra Flagship Showroom\n\nLive showroom revenue, vault stock, karigar work, and customer credit ledger.\n\nToday\nWeek\nMonth\nAll\n+ POS Sale\nTODAY SALES\n\u20b95,09,149\n+18.4% vs yday\nMONTH REVENUE\n\u20b95,09,149\nPaid: \u20b95,09,149\nCUSTOMER DUE\n\u20b92,80,000\nFrom custom orders & credit\nVAULT VALUATION\n\u20b91,45,08,500\n1 items near threshold\nGOLD IN STOCK\n1323.12 g\n22K / 18K Hallmarked\nDIAMONDS\n9.54 Cts\nIGI / GIA Certified\nPURE SILVER\n7000.00 g\n92.5 Sterling Utensils\nACTIVE ATELIER\n2 In Progress\n1 Custom \u2022 1 Repairs\nDAILY REVENUE TREND\n\n7-day showroom billing revenue (INR)\n\nLive POS Feed\n20-Nov\n21-Nov\n22-Nov\n23-Nov\n24-Nov\n25-Nov\nToday\n\u20b90k\n\u20b9150k\n\u20b9300k\n\u20b9450k\n\u20b9600k\nSALES BY METAL\n\nGross revenue share\n\n22K Bridal Gold\n55%\nDiamond Solitaires\n26%\nInvestment Coins\n9%\n925 Pure Silver\n6%\nPlatinum Bands\n4%\nFAST MOVING JEWELLERY\n\nHighest velocity retail SKUs\n\nVault Catalog \u2192\n22K Royal Kundan Bridal Haar Set\nSKU: SKU-GLD-NK-001 \u2022 GOLD_22K\n\u20b95,12,000\n8 units billed\n18K Eternia Solitaire Diamond Ring (1.02 ct)\nSKU: SKU-DIA-RG-002 \u2022 GOLD_18K\n\u20b93,65,000\n8 units billed\n22K Antique Temple Lakshmi Kada Pair\nSKU: SKU-GLD-BN-003 \u2022 GOLD_22K\n\u20b93,68,000\n8 units billed\n24K 999 Fine Gold Minted Coin (10 Grams)\nSKU: SKU-COI-GLD-004 \u2022 GOLD_24K\n\u20b978,500\n8 units billed\nSHOWROOM SALES LEADERS\n\nStaff volume & closed counter tickets\n\nStaff Roster \u2192\nV\nVikramaditya Verma\nManaging Director\n\u20b95,09,149\n4 sales closed\nR\nRamesh Kulkarni\nShowroom General Manager\n\u20b95,09,149\n4 sales closed\nA\nAnanya Deshmukh\nSales Floor Lead\n\u20b95,09,149\n4 sales closed\nKARIGAR REPAIRS\n1 Open Tickets\nCUSTOM ATELIER\n1 in Crafting"
+}
